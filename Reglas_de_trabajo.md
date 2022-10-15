@@ -1,18 +1,435 @@
- | 1.       Integrantes:                                                                                                                                                                                                                                                                                          | [a.       Yosef Lozada  - y.lozada@uniandes.edu.co](mailto:y.lozada@uniandes.edu.co)                                                                                                                                             |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [b.       Edwin Torres  -   ea.torresl1@uniandes.edu.co](mailto:ea.torresl1@uniandes.edu.co)                                                                                                                                                                                                                   |
-| [c.       Nicolás Eduardo Escobar Pinzón  -  ne.escobar@uniandes.edu.co](mailto:ne.escobar@uniandes.edu.co)                                                                                                                                                                                                    |
-| [d.       Fredy Alejandro Russi Fajardo -  f.russi@uniandes.edu.co](mailto:f.russi@uniandes.edu.co)                                                                                                                                                                                                            |
-| 2.       Acuerdos:                                                                                                                                                                                                                                                                                             | a.       Informar obstáculos oportunamente que dificulten el avance de los entregables.                                                                                                                                          |
-| b.       Ser puntuales en las reuniones y avisar en caso de alguna eventualidad.                                                                                                                                                                                                                               |
-| c.       Participación activa en las sesiones.                                                                                                                                                                                                                                                                 |
-| d.       Usar los canales de comunicación (WhatsApp,  Slack  y zoom) frecuentemente para asegurar la sintonía con el trabajo en equipo.                                                                                                                                                                        |
-| e.       Planear las actividades del proyecto y refinarlo.                                                                                                                                                                                                                                                     |
-| 3.       Metodología                                                                                                                                                                                                                                                                                           | a.       Frecuencia, días y hora de las reuniones:                                                                                                                                                                               |                                                                i.      Reuniones obligatorias: Estas se llevará a cabo los días lunes y jueves a partir de las 8 pm. El lunes se usará para planear los entregables del proyecto, mientras que los días jueves se usaran para refinar el producto y para pair programming |
-|                                                              ii.      Reuniones extraordinarias: Estas no son obligatorias, sin embargo, dependiente de la carga de trabajo del proyecto, estas se podrán llevar a cabo los días sábados de 8am a 1 pm y son de común a acuerdo entre los miembros del equipo. |
-| [b.        Lugar: estas reuniones se harán por vía zoom en el siguiente link:](https://uniandes-edu-co.zoom.us/j/85732171352?pwd=dTBoK0FyeHdjV3UvK0EwcDhIUzdPQT09)                                                                                                                                             | [https://uniandes-edu-co.zoom.us/j/85732171352?pwd=dTBoK0FyeHdjV3UvK0EwcDhIUzdPQT09](https://uniandes-edu-co.zoom.us/j/85732171352?pwd=dTBoK0FyeHdjV3UvK0EwcDhIUzdPQT09)                                                         |
-| c.       Forma de gestionar y aseguramiento de la realización de las tareas:                                                                                                                                                                                                                                   |                                                                [i.      El proyecto se trabajara en Github a través del siguiente repositorio: https://github.com/ylozadaga/vinyls-app](https://github.com/ylozadaga/vinyls-app) |
-|                                                              ii.      Se empleara Gitflow en el desarrollo del proyecto.                                                                                                                                                                                       |
-|                                                            iii.      La persona encargada realizar el merge a develop y master será Yosef Lozada.                                                                                                                                                              |
-|                                                            iv.      Todos los integrantes del equipo deberán revisar los pull request de los miembros del equipo                                                                                                                                               |
-|                                                              v.      Con el fin de asegurar el cumplimiento de las tareas los jueves el equipo se reunirá con el fin de refinar el proyecto (historias de usuario, código, muckups, etc.)                                                                      |
+
+
+| 1.       Integrantes: | [a.       Yosef Lozada  - y.lozada@uniandes.edu.co](mailto:y.lozada@uniandes.edu.co)                        |
+| --------------------- | ----------------------------------------------------------------------------------------------------------- |
+|                       | [b.       Edwin Torres  -   ea.torresl1@uniandes.edu.co](mailto:ea.torresl1@uniandes.edu.co)                |
+|                       | [c.       Nicolás Eduardo Escobar Pinzón  -  ne.escobar@uniandes.edu.co](mailto:ne.escobar@uniandes.edu.co) |
+|                       | [d.       Fredy Alejandro Russi Fajardo -  f.russi@uniandes.edu.co](mailto:f.russi@uniandes.edu.co)         |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/ADMIN/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/ADMIN/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+.font5
+	{color:black;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;}
+.font6
+	{color:black;
+	font-size:7.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding:0px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl73
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;}
+.xl74
+	{color:#0563C1;
+	text-decoration:underline;
+	text-underline-style:single;
+	text-align:left;
+	vertical-align:middle;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+1.       Integrantes: | a.         Yosef Lozada  -   y.lozada@uniandes.edu.co
+-- | --
+b.         Edwin Torres  -   ea.torresl1@uniandes.edu.co
+c.         Nicolás Eduardo Escobar Pinzón  -  ne.escobar@uniandes.edu.co
+d.         Fredy Alejandro Russi Fajardo -    f.russi@uniandes.edu.co
+
+
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/ADMIN/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/ADMIN/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+.font5
+	{color:black;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;}
+.font6
+	{color:black;
+	font-size:7.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding:0px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl73
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;}
+.xl74
+	{color:#0563C1;
+	text-decoration:underline;
+	text-underline-style:single;
+	text-align:left;
+	vertical-align:middle;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+1.       Integrantes: | a.         Yosef Lozada  -   y.lozada@uniandes.edu.co
+-- | --
+b.         Edwin Torres  -   ea.torresl1@uniandes.edu.co
+c.         Nicolás Eduardo Escobar Pinzón  -  ne.escobar@uniandes.edu.co
+d.         Fredy Alejandro Russi Fajardo -    f.russi@uniandes.edu.co
+
+
+
+</body>
+
+</html>
