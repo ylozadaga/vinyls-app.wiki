@@ -1,4 +1,4 @@
-[# The Software Design Company 
+# The Software Design Company 
 ## Procesos de desarrollo ágil
 
 ***
