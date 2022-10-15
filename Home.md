@@ -1,5 +1,5 @@
 # The Software Design Company 
-## Procesos de desarrollo ágil
+## Ingeniería de software para aplicacione móbiles
 
 ***
 ## Integrantes
