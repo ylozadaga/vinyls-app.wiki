@@ -1,15 +1,15 @@
 ### Menú
 
-### WIKI GRUPO 23
+### WIKI GRUPO xx
 
 #### HOME
 -----------------
-#### VISION DEL PROYECTO
-   * [Canvas del equipo 23](link)
-   * [Visual Story Map](link)
+#### DESCRIPCIÓN
+   * [Backlog del producto](link)
+   * [Listado de tareas](link)
 -----------------
-#### REQUERIMIENTOS
-   * [Listado priorizado de historias de usuario](link) 
+#### REUNIONES
+   * [FDFDFD](link) 
 
 
 
