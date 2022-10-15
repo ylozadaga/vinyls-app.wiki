@@ -11,7 +11,7 @@
    * [Diseño de UX/UI](link)
 -----------------
 #### REGLAS DE TRABAJO
-   * [Reglas de trabajo](link) 
+   * [Reglas de trabajo](Reglas de trabajo) 
 #### REUNIONES
    * [Primera reunión](link) 
 
