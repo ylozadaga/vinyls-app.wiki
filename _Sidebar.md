@@ -6,10 +6,16 @@
 -----------------
 #### DESCRIPCIÓN
    * [Backlog del producto](link)
+   * [Historias de Usuario](link)
    * [Listado de tareas](link)
+   * [Diseño de UX/UI](link)
 -----------------
+#### REGLAS DE TRABAJO
+   * [Reglas de trabajo](link) 
 #### REUNIONES
-   * [FDFDFD](link) 
+   * [Primera reunión](link) 
+
+
 
 
 
