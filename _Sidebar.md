@@ -6,7 +6,7 @@
 -----------------
 #### DESCRIPCIÓN
    * [Backlog del producto](link)
-   * [Historias de Usuario](link)
+   * [Historias de Usuario](Historias_de_usuario)
    * [Listado de tareas](link)
    * [Diseño de UX/UI](link)
 -----------------
