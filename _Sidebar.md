@@ -13,7 +13,7 @@
 #### REGLAS DE TRABAJO
    * [Reglas de trabajo](Reglas_de_trabajo) 
 #### REUNIONES (lunes)
-   * [Primera reunión](link) 
+   * [Primera reunión](Primera-Reunion-de-equipo) 
 
 
 
