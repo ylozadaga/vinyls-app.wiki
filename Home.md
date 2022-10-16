@@ -1,5 +1,5 @@
 # The Software Design Company 
-## Ingeniería de software para aplicacione móbiles
+## Ingeniería de software para aplicaciones móbiles
 
 ***
 ## Integrantes
