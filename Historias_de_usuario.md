@@ -4,3 +4,5 @@
 |  [HU02](HU02)| Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él. | [@edwin15torres](https://github.com/edwin15torres) |
 |  [HU03](HU03)| Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan. | [@ARussiMISO](https://github.com/ARussiMISO) |
 |  [HU04](HU04)| Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él. | [@ARussiMISO](https://github.com/ARussiMISO) |
+|  [HU05](HU05)| Consultar el listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. | [@ylozadaga](https://github.com/ylozadaga) |
+|  [HU06](HU06)| Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | [@ylozadaga](https://github.com/ylozadaga) |
