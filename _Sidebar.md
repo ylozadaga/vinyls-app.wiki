@@ -8,7 +8,7 @@
    * [Reglas de trabajo](Reglas_de_trabajo) 
 -----------------
 #### PROTOTIPO DIGITAL
-   * [Diseño de UX/UI](link) 
+   * [Diseño de UX/UI](Prototipo-Figma) 
 -----------------
 #### INCEPTION
    * [Primera reunión](Primera-Reunion-de-equipo) 
