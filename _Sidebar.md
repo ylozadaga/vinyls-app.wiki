@@ -16,7 +16,7 @@
 #### BACKLOG
    * [Listado de tareas](https://github.com/users/ylozadaga/projects/5) 
 #### PROTOTIPO DIGITAL
-   * [FIGMA](link) 
+   * [Diseño de UX/UI](link) 
 -----------------
 #### INCEPTION
    * [Primera reunión](Primera-Reunion-de-equipo) 
