@@ -15,7 +15,8 @@
 
 #### BACKLOG
    * [Historias de Usuario](Historias_de_usuario)
-   * [Listado de tareas](https://github.com/users/ylozadaga/projects/5) 
+   * [Listado de Historias](https://github.com/users/ylozadaga/projects/5/views/1)
+   * [Listado de tareas](https://github.com/users/ylozadaga/projects/5/views/2) 
 -----------------
 #### SPRINT 1
    * [Lunes de reunión](link) 
