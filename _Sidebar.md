@@ -14,7 +14,7 @@
    * [Reglas de trabajo](Reglas_de_trabajo) 
 -----------------
 #### BACKLOG
-   * [BACKLOG](https://github.com/users/ylozadaga/projects/5) 
+   * [Listado de tareas](https://github.com/users/ylozadaga/projects/5) 
 #### PROTOTIPO DIGITAL
    * [FIGMA](link) 
 -----------------
