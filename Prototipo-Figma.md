@@ -1,1 +1,1 @@
-Para ver el Prototipo en Figma haga click **[Aqui](https://www.figma.com/proto/3vLqKkqb65IRnB1GmW1qs9/Vinyls-App?node-id=7%3A3&scaling=scale-down&page-id=0%3A1&starting-point-node-id=7%3A3)**
+Para ver el Prototipo en Figma haga click **[Aqui](https://www.figma.com/file/3vLqKkqb65IRnB1GmW1qs9/Vinyls-App?node-id=0%3A1)**
