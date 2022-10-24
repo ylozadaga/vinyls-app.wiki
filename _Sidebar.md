@@ -12,6 +12,7 @@
 -----------------
 #### INCEPTION
    * [Primera reunión](Primera-Reunion-de-equipo) 
+   * [segunda reunión](Segunda-Reunion-de-equipo) 
 
 #### Backlog
    * [Historias de Usuario](Historias_de_usuario)
