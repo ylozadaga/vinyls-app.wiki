@@ -5,7 +5,7 @@
 ## Integrantes
 
 | Nombre                          | Correo                      |Código estudiante |
-| ------------------------------- | --------------------------- | |
+| ------------------------------- | --------------------------- | ----------------------- |
 | Yosef Lozada | y.lozada@uniandes.edu.co |--------------- |
 | Edwin Torres Leguizamón  | ea.torresl1@uniandes.edu.co  | |
 | Nicolás Eduardo Escobar Pinzón | ne.escobar@uniandes.edu.co | |
