@@ -26,10 +26,14 @@
    * [Retrospectiva](Retrospectiva-Sprint-1)
 -----------------
 #### SPRINT 2
-   * [Lunes de reunión](link) 
+   * [Primera reunión](Primera-Reunion-Sprint-2) 
+   * [Segunda reunión](Segunda-Reunion-Sprint-2)
+   * [Retrospectiva](Retrospectiva-Sprint-2)
 -----------------
 #### SPRINT 3
-   * [Lunes de reunión](link) 
+   * [Primera reunión](Primera-Reunion-Sprint-3) 
+   * [Segunda reunión](Segunda-Reunion-Sprint-3)
+   * [Retrospectiva](Retrospectiva-Sprint-3)
 
 
 
