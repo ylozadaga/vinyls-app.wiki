@@ -21,7 +21,9 @@
    * [Listado de tareas](https://github.com/users/ylozadaga/projects/5/views/2) 
 -----------------
 #### SPRINT 1
-   * [Lunes de reunión](link) 
+   * [Primera reunión](Primera-Reunion-Sprint-1) 
+   * [Segunda reunión](Segunda-Reunion-Sprint-1)
+   * [Retrospectiva](Retrospectiva-Sprint-1)
 -----------------
 #### SPRINT 2
    * [Lunes de reunión](link) 
