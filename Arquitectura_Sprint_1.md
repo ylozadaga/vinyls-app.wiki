@@ -4,11 +4,11 @@
 
 ## Estrategia de Arquitectura
 
-### Vista funcional
-![Diagrama C C DevNube](link)
+### Diagrama de clases
+![Diagrama de clases](link)
 
-### Vista de información
-![class-diagram](link)
+### Diagrama de paquetes
+![Diagrama de clases](link)
 
-### Vista de despliegue
-![Diagrama Despliegue DevNube](link)
+### Diagrama de componententes
+![Diagrama de componententes](link)
