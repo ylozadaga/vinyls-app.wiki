@@ -25,7 +25,8 @@
    * [Primera reunión](Primera-Reunion-Sprint-1) 
    * [Segunda reunión](Segunda-Reunion-Sprint-1)
    * [Retrospectiva](Retrospectiva-Sprint-1)
-   * [Arquitectura Sprint 1](Arquitectura_Sprint_1)
+   * [Diseño arquitectonico](Arquitectura_Sprint_1)
+   * [Estrategia de pruebas](Estrategia_de_pruebas)
 -----------------
 #### SPRINT 2
    * [Primera reunión](Primera-Reunion-Sprint-2) 
