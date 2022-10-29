@@ -12,5 +12,5 @@
 ### Diagrama de paquetes - Alejo
 ![Diagrama de clases](link)
 
-### Diagrama de componententes - Edwin
+### Diagrama de componententes - MVVM - Edwin
 ![Diagrama de componententes](link)
