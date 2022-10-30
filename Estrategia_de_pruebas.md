@@ -1,13 +1,8 @@
 ## 1. Aplicación Bajo Pruebas
-### 1.1 Vinyls App
-- Who will approve this document?
-- Software Testing activities carried out with timelines
-Testing de aplicación móvil Vinilos.
- 
-_Scope and Overview is the first section of the test strategy paper. Any product’s overview includes information about who should approve, review, and use the document. The testing activities and phases that must be approved were also described in the test strategy paper._
-_An overview of the project, as well as information on who should utilize this page. _
-_Include information such as who will evaluate and approve the document. _
-_Define the testing activities and phases that will be performed, as well as the timetables that will be followed in relation to the overall project timelines stated in the test plan._
+### **1.1 Nombre:** Vinyls App
+### **1.2 Version:** 1.0
+### **1.3 Descripción: **
+
  
 ## 2. Metodología
 - Process of testing
