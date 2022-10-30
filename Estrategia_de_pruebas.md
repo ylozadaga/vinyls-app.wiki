@@ -24,5 +24,5 @@
 ## 2.3 Presupuesto de Pruebas
 ### 2.3.1 Recursos Humanos
 ### 2.3.2 Recursos Computacionales
-## 2.4 Tecnicas, Niveles y Tipos de Pruebas
-## 2.5 Distribucion de Esfuerzo
+## 2.4 Tecnicas, Niveles y Tipos de Pruebas 
+## 2.5 Distribucion del Esfuerzo 
