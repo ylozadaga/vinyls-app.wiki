@@ -1,5 +1,5 @@
-## 1. Alcance
-- Who will review the document?
+## 1. Aplicación Bajo Pruebas
+###1.1
 - Who will approve this document?
 - Software Testing activities carried out with timelines
 Testing de aplicación móvil Vinilos.
