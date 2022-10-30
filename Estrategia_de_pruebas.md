@@ -4,7 +4,7 @@
 
 ### 1.2 Version: 1.0
 
-### 1.3 Descripción: aqui la descripcion
+### 1.3 Descripcion: aqui la desc
 
 ### 1.4 Funcionalidades Core
 
