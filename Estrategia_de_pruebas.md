@@ -1,5 +1,5 @@
 ## 1. Aplicación Bajo Pruebas
-###1.1
+### 1.1 Vinyls App
 - Who will approve this document?
 - Software Testing activities carried out with timelines
 Testing de aplicación móvil Vinilos.
