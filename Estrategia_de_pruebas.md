@@ -27,9 +27,9 @@ Las pruebas se diseñarán/desarrollarán durante los Sprints planteados de desa
 
 ## 2.3 Presupuesto de Pruebas
 ### 2.3.1 Recursos Humanos
-- (1) QA engineer junior, 8 horas semanales.
+- (1) QA engineer junior, 8 horas semanales _(ad honoris)_.
 ### 2.3.2 Recursos Computacionales
-- (1) Máquina personal-local, Intel Core i7 32gb-ram.
+- (1) Máquina personal-local, Intel Core i7 32gb-ram _(sin costos asociados)_.
 ## 2.4 Tecnicas, Niveles y Tipos de Pruebas 
 
 Nivel | Tipo | Tecnica  
