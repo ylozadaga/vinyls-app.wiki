@@ -12,9 +12,9 @@ Vinyls es una aplicacion movil android, que permite a coleccionistas de vinilos,
 
 | Sprint | Duración | Funcionalidades
 |--|--|--
-|S1| 2 semanas| HU001-HU002
-|S2| 2 semanas| HU003-HU004-HU005
-|S3| 2 semanas| HU006-HU007-HU008
+|S1| 2 semanas| HU01-HU02
+|S2| 2 semanas| HU03-HU04-HU05
+|S3| 2 semanas| HU06-HU07-HU08
 
 # 2. Contexto de la Estrategia de Pruebas
 
