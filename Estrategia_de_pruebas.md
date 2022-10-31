@@ -4,7 +4,9 @@
 
 ## 1.2 Version: 1.0
 
-## 1.3 Descripcion: aqui la desc
+## 1.3 Descripcion: 
+
+Vinyls es una aplicacion movil android, que permite a coleccionistas de vinilos, gestionar los mismos 
 
 ## 1.4 Funcionalidades Core
 
