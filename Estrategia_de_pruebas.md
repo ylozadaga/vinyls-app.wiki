@@ -33,7 +33,7 @@ Las pruebas se diseñarán/desarrollarán durante los Sprints planteados de desa
 ## 2.4 Tecnicas, Niveles y Tipos de Pruebas 
 
 Nivel | Tipo | Tecnica  
--- | -- | -- | --
+-- | -- | -- 
 Integracion | Funcionales | API - Automatizadas 
 Integracion | Positivas | API - Automatizadas 
 Integracion | Negativas | API - Automatizadas 
