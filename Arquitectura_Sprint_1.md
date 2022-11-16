@@ -7,7 +7,8 @@
 
 
 ### Diagrama de paquetes
-**[Diagrama de paquetes](https://www.figma.com/file/3vLqKkqb65IRnB1GmW1qs9/Vinyls-App?node-id=0%3A1)**
+![package diagram](https://user-images.githubusercontent.com/98660561/202057782-fd8a8ffc-8959-4a49-ba29-d4a698ad2e3d.png)
+
 
 ### Diagrama de componentes
 ![Modelo Componentes](https://user-images.githubusercontent.com/98726866/198932639-6bc46188-05d9-4231-b3ad-b7dd9e16d9ce.png)
