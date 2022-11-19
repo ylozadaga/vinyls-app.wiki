@@ -1,3 +1,3 @@
-## Reunión Lunes 31 de Octubre
+## Reunión Lunes 14 de Noviembre
 
-Para ver la grabación de la primera reunión haga clic [Aquí](https://web.microsoftstream.com/video/50d1cec4-2534-4afd-a2ac-c93ba2b377c4)
+Para ver la grabación de la primera reunion haga clic [Aquí](https://web.microsoftstream.com/video/72086172-15b0-48bd-a989-75e23b1b3c72)
