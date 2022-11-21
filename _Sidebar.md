@@ -32,6 +32,9 @@
    * [Primera reunión](Primera-Reunion-Sprint-2) 
    * [Segunda reunión](Segunda-Reunion-Sprint-2)
    * [Retrospectiva](Retrospectiva-Sprint-2)
+   * [Perfilamiento](Perfilamiento)
+   * [Micro optimizadores](Micro-optimizadores)
+   * [Estrategia de pruebas](Estrategia_de_pruebas)
 -----------------
 #### SPRINT 3
    * [Primera reunión](Primera-Reunion-Sprint-3) 
