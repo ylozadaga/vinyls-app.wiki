@@ -47,5 +47,10 @@ El 50% del esfuerzo semanal de QA engineer estará enfocado en las pruebas funci
 Para correcta ejecución de las pruebas automatizadas se requiere lo siguiente:
 * El emulador o dispositivo físico sobre el cual se realizarán las pruebas debe tener una versión de API mínima de 21 y máxima de de 32 (siendo ésta la objetivo).
 * Como se recomienda por la documentación de Android y para evitar fragilidad en las pruebas con Espresso realizar unos ajustes relacionados con la escala de animación en las opciones de desarrollador en el emulador o dispositivo físico a usar tal como se indica en el siguiente [enlace](https://developer.android.com/training/testing/espresso/setup#set-up-environment).
+* Estando en la vista Android dirigirse al paquete com.example.vinyls (androidTest)/navigation tal como se muestra a continuación:
+![image](https://user-images.githubusercontent.com/98660561/202955567-a0ef165a-b0fe-4af3-9696-32d6b0e5a447.png)
+* Sobre el paquete navigation dar clic derecho y seleccionar la opción "Run Tests ...":
+![image](https://user-images.githubusercontent.com/98660561/202955831-fcf04744-4fcb-4b33-80c1-6a4e66f0b297.png)
+
 
 ## 3.2 Pruebas E2E manuales
