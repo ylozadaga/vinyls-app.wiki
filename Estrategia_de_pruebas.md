@@ -88,7 +88,7 @@ Para correcta ejecución de las pruebas automatizadas se requiere lo siguiente:
 
 ![image](https://user-images.githubusercontent.com/98660561/202960547-10007b3a-e3bd-4ef4-ac75-8e0c08fa67ee.png)
 
-3. Se tiene el menú de visitante con la palabra "Visitante" en la parte superior y dos botones para navegar a las correspondientes listas. Clic en "ARTISTAS".
+3. Se tiene el menú de visitante con la palabra "Visitante" en la parte superior y tres botones para navegar a las correspondientes listas. Clic en "ARTISTAS".
 
 ![image](https://user-images.githubusercontent.com/98660561/202960622-cec170dd-afee-4ef5-bc68-4ee2ec70c79a.png)
 
@@ -100,5 +100,20 @@ Para correcta ejecución de las pruebas automatizadas se requiere lo siguiente:
 
 ![image](https://user-images.githubusercontent.com/98660561/202960746-dc927395-e141-46bb-9dbe-ac5910121d6d.png)
 
+### 3.2.3 Prueba de lista de coleccionistas como Visitante
+1. Iniciar la app.
+
+![image](https://user-images.githubusercontent.com/98660561/202960318-fd20fa31-3a5e-45e2-9d48-008f45af0cab.png)
+
+2. Se debe visualizar el titulo VinilosApp y los botones correspondientes al ingreso. Clic en Visitante:
+
+![image](https://user-images.githubusercontent.com/98660561/202960547-10007b3a-e3bd-4ef4-ac75-8e0c08fa67ee.png)
+
+3. Se tiene el menú de visitante con la palabra "Visitante" en la parte superior y tres botones para navegar a las correspondientes listas. Clic en "COLECCIONISTAS".
+
+![image](https://user-images.githubusercontent.com/98660561/202960976-534a7b8c-4bca-4d09-b0e1-cfc9d4b32cc3.png)
+
+4. Se cargan los coleccionistas disponibles a través de un RecyclerView.
+![image](https://user-images.githubusercontent.com/98660561/202961058-a0c29e4a-a167-4ffc-ac0f-cd11799799ee.png)
 
 
