@@ -60,15 +60,22 @@ Para correcta ejecución de las pruebas automatizadas se requiere lo siguiente:
 ## 3.2 Pruebas E2E manuales
 ### 3.2.1 Prueba de detalle de albumes como Coleccionista
 1. Iniciar la app.
-![image](https://user-images.githubusercontent.com/98660561/202959855-d76b7b6a-4bd5-41fd-9e22-0750c47647cb.png)
+
+![image](https://user-images.githubusercontent.com/98660561/202960318-fd20fa31-3a5e-45e2-9d48-008f45af0cab.png)
+
 2. Se debe visualizar el titulo VinilosApp y los botones correspondientes al ingreso. Clic en Coleccionista:
+
 ![image](https://user-images.githubusercontent.com/98660561/202960031-66701403-c011-49b9-8160-31bd8006b0e9.png)
 
 3. Se tiene el menú de coleccionista con la palabra "Coleccionista" en la parte superior y dos botones para navegar a las correspondientes listas. Clic en "ALBUMES".
+
 ![image](https://user-images.githubusercontent.com/98660561/202960083-19d3ad28-15dc-4584-8c90-a6c9e2578fdf.png)
 
 4. Se cargan los álbumes disponibles a través de un RecyclerView. Clic en el primero que aparece en la lista.
+
 ![image](https://user-images.githubusercontent.com/98660561/202960182-5e6b3219-31bc-4b6f-9cf8-656fce16d80b.png)
 
 5. Se carga una pantalla donde se muestra el detalle del álbum seleccionado.
-![image](https://user-images.githubusercontent.com/98660561/202960243-b4289e00-7ab3-4b95-89ec-426f1e72d9f8.png)
+
+![image](https://user-images.githubusercontent.com/98660561/202960401-324b86aa-3cad-4504-9e7f-333d8e434a60.png)
+
