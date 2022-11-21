@@ -46,6 +46,6 @@ El 50% del esfuerzo semanal de QA engineer estará enfocado en las pruebas funci
 ### 3.2 Preparación previa
 Para correcta ejecución de las pruebas automatizadas se requiere lo siguiente:
 * El emulador o dispositivo físico sobre el cual se realizarán las pruebas debe tener una versión de API mínima de 21 y máxima de de 32 (siendo ésta la objetivo).
-* Tal cómo se recomienda por la documentación de Android y para evitar fragilidad en las pruebas con Espresso realizar unos ajustes en las opciones de desarrollador en el emulador o dispositivo físico a usar tal como se indica en el siguiente [enlace](https://developer.android.com/training/testing/espresso/setup#set-up-environment).
+* Como se recomienda por la documentación de Android y para evitar fragilidad en las pruebas con Espresso realizar unos ajustes relacionados con la escala de animación en las opciones de desarrollador en el emulador o dispositivo físico a usar tal como se indica en el siguiente [enlace](https://developer.android.com/training/testing/espresso/setup#set-up-environment).
 
 ## 3.2 Pruebas E2E manuales
