@@ -35,9 +35,13 @@ Las pruebas se diseñarán/desarrollarán durante los Sprints planteados de desa
 Nivel | Tipo | Tecnica  
 -- | -- | -- 
 Integracion | Funcionales | API - Automatizadas 
-Integracion | Positivas | API - Automatizadas 
-Integracion | Negativas | API - Automatizadas 
+Sistema| Funcionales| Manuales
 
 ## 2.5 Distribucion del Esfuerzo 
 
 El 50% del esfuerzo semanal de QA engineer estará enfocado en las pruebas funcionales. El 50% restante se dividirá en partes iguales para la realización de pruebas tipo Positivas y Negativas.
+
+### 3 Desarrollo de pruebas
+## 3.1 Pruebas de integración automatizadas
+
+## 3.2 Pruebas E2E manuales
