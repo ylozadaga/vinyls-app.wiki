@@ -53,5 +53,8 @@ Para correcta ejecución de las pruebas automatizadas se requiere lo siguiente:
 * Sobre el paquete navigation dar clic derecho y seleccionar la opción "Run Tests ...":
 ![image](https://user-images.githubusercontent.com/98660561/202955831-fcf04744-4fcb-4b33-80c1-6a4e66f0b297.png)
 
+* Se tienen un total de 21 pruebas que comprenden las HU correspondientes a los dos primeros sprints, deben ejecutarse con éxito:
+![image](https://user-images.githubusercontent.com/98660561/202956537-eceb480f-13c6-42fc-9f14-a20b1b2714c5.png)
+
 
 ## 3.2 Pruebas E2E manuales
