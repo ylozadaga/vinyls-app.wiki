@@ -41,7 +41,7 @@ Sistema| Funcionales| Manuales
 
 El 50% del esfuerzo semanal de QA engineer estará enfocado en las pruebas funcionales. El 50% restante se dividirá en partes iguales para la realización de pruebas tipo Positivas y Negativas.
 
-### 3 Desarrollo de pruebas
+# 3 Desarrollo de pruebas
 ## 3.1 Pruebas de integración automatizadas
 
 ## 3.2 Pruebas E2E manuales
