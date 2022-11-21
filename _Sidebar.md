@@ -34,6 +34,7 @@
    * [Retrospectiva](Retrospectiva-Sprint-2)
    * [Perfilamiento](Perfilamiento)
    * [Micro optimizadores](Micro-optimizadores)
+   * [Diseño arquitectonico](Arquitectura_Sprint_1)
    * [Estrategia de pruebas](Estrategia_de_pruebas)
 -----------------
 #### SPRINT 3
