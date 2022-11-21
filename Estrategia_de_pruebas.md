@@ -58,3 +58,6 @@ Para correcta ejecución de las pruebas automatizadas se requiere lo siguiente:
 
 
 ## 3.2 Pruebas E2E manuales
+### 3.2.1 Prueba de detalle de albumes como Coleccionista
+1. Iniciar la app
+2. Clic en Coleccionista
