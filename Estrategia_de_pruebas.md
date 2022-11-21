@@ -114,6 +114,7 @@ Para correcta ejecución de las pruebas automatizadas se requiere lo siguiente:
 ![image](https://user-images.githubusercontent.com/98660561/202960976-534a7b8c-4bca-4d09-b0e1-cfc9d4b32cc3.png)
 
 4. Se cargan los coleccionistas disponibles a través de un RecyclerView.
+
 ![image](https://user-images.githubusercontent.com/98660561/202961058-a0c29e4a-a167-4ffc-ac0f-cd11799799ee.png)
 
 
