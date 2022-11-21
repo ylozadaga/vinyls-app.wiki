@@ -11,6 +11,7 @@
 
 
 ### Diagrama de componentes
-![Modelo Componentes](https://user-images.githubusercontent.com/98726866/198932639-6bc46188-05d9-4231-b3ad-b7dd9e16d9ce.png)
+![Arquitectura_S2](https://user-images.githubusercontent.com/98726866/203174672-8dc3ba7b-11d3-4d99-b52c-c35e127938ca.png)
+
 
 
