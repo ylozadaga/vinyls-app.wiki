@@ -48,7 +48,7 @@
    * [Diseño arquitectonico](Arquitectura_Sprint_1)
    * [Estrategia de pruebas](Estrategia_de_pruebas)
    * [Reflexión de la estimación y grafica de la velocidad](Reflexión_y_estimación)
-   * [Resultados pruebas de accesibilidad](Pruebas_accesibilidad)
+   * [Resultados pruebas de accesibilidad App Sprint v2.0](Pruebas_accesibilidad_v2.0)
 
 
 
