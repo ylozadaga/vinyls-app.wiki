@@ -126,12 +126,15 @@ Se realiza un barrido general por todas las HU implementadas encontrándose los 
 1. Menu inicial: se tiene como recomendación aumentar el contraste de colores, pues se tiene uno muy bajo.
 
 ![image](https://user-images.githubusercontent.com/98660561/205525134-861e1446-9aed-41b8-be0d-bc8b304de491.png)
+
 2. Menu inicial y todas las demás: se encuentra como sugerencia hacer más grande el botón que realiza el retorno al home.
 
 ![image](https://user-images.githubusercontent.com/98660561/205525175-f5d72e47-b7a3-4269-8ae3-a7bba95586a6.png)
+
 3. Botones de toda la aplicación: hay un contraste un poco bajo entre el fondo del botón y el fondo general de la aplicación.
 
 ![image](https://user-images.githubusercontent.com/98660561/205525361-6b8cd45e-be70-49c8-b92c-8d691d407b44.png)
+
 ###3.3.2 Solución a los problemas usados:
 1. Se utiliza un color amarillo más claro #FFC107 que permite un mayor contraste del label y el fondo de la aplicación.
 
