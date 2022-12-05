@@ -49,6 +49,7 @@
    * [Estrategia de pruebas](Estrategia_de_pruebas)
    * [Reflexión de la estimación y grafica de la velocidad](Reflexión_y_estimación)
    * [Resultados pruebas de accesibilidad App Sprint v2.0](Pruebas_accesibilidad_v2.0)
+   * [Resultados pruebas de accesibilidad App Sprint v3.0](Pruebas_accesibilidad_v3.0)
 
 
 
