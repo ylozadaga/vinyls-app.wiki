@@ -146,12 +146,15 @@ Se encuentra que el fallo no está asociado a un mal funcionamiento de la aplica
 
 4. Se cargan el formulario para crear álbum. Diligenciar los datos correctamente:
 
+
 ![image](https://user-images.githubusercontent.com/98660561/205564755-28d61de8-85e1-4a37-8641-fd1c753a56b1.png)
+
 
 ![image](https://user-images.githubusercontent.com/98660561/205564822-371d9711-e6cb-4276-98b7-bf4340710e6f.png)
 
 
 5. Se muestra mensaje de confirmación en la pantalla:
+
 
 ![image](https://user-images.githubusercontent.com/98660561/205564945-221a3caa-d01e-4e22-8670-b78aa78f1fc9.png)
 
