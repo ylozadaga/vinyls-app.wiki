@@ -2,7 +2,7 @@
 
 ## 1.1 Nombre: Vinyls App
 
-## 1.2 Version: 2.0
+## 1.2 Version: 3.0
 
 ## 1.3 Descripcion: 
 
