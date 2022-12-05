@@ -95,15 +95,15 @@ Se encuentra que el fallo no está asociado a un mal funcionamiento de la aplica
 
 2. Se debe visualizar el titulo VinilosApp y los botones correspondientes al ingreso. Clic en Visitante:
 
-![image](https://user-images.githubusercontent.com/98660561/202960547-10007b3a-e3bd-4ef4-ac75-8e0c08fa67ee.png)
+![image](https://user-images.githubusercontent.com/98660561/205563096-b77eefcf-e3a6-47ac-b6c8-0394178d1ea3.png)
 
 3. Se tiene el menú de visitante con la palabra "Visitante" en la parte superior y tres botones para navegar a las correspondientes listas. Clic en "ARTISTAS".
 
-![image](https://user-images.githubusercontent.com/98660561/202960622-cec170dd-afee-4ef5-bc68-4ee2ec70c79a.png)
+![image](https://user-images.githubusercontent.com/98660561/205563152-883bd3f1-e2db-4994-b3f3-05e72b0e359b.png)
 
 4. Se cargan los artistas disponibles a través de un RecyclerView. Clic en el primero y único que aparece en la lista.
 
-![image](https://user-images.githubusercontent.com/98660561/202960703-4d089f40-6a59-49e5-89b5-1f49aedabdea.png)
+![image](https://user-images.githubusercontent.com/98660561/205563229-357b0ed3-31f7-4b89-91e9-b461c002a49d.png)
 
 5. Se carga una pantalla donde se muestra el detalle del artista seleccionado.
 
