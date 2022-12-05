@@ -46,7 +46,7 @@
    * [Micro optimizadores](Micro-optimizadores)
    * [Diseño arquitectónico](Arquitectura)
    * [Estrategia de pruebas](Estrategia_de_pruebas)
-   * [Accesibilidad y buenas prácticas](Accesibilidad_y_buenas prácticas)
+   * [Accesibilidad y buenas prácticas](Accesibilidad_y_buenas_prácticas)
    * [Reflexión de la estimación y grafica de la velocidad](Reflexión_y_estimación)
    * [Resultados pruebas de accesibilidad App Sprint v2.0](Pruebas_accesibilidad_v2.0)
    * [Resultados pruebas de accesibilidad App Sprint v3.0](Pruebas_accesibilidad_v3.0)
