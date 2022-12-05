@@ -130,3 +130,33 @@ Se encuentra que el fallo no está asociado a un mal funcionamiento de la aplica
 
 ![image](https://user-images.githubusercontent.com/98660561/205563901-48d4af27-5e33-4c33-ae0c-6e5171a88d95.png)
 
+
+### 3.2.4 Prueba de crear álbum como Coleccionista
+1. Iniciar la app.
+
+![image](https://user-images.githubusercontent.com/98660561/205562238-30e02b8e-eea1-4795-90b6-ba4035b5fdb9.png)
+
+2. Se debe visualizar el titulo VinilosApp y los botones correspondientes al ingreso. Clic en Coleccionista:
+
+![image](https://user-images.githubusercontent.com/98660561/205562383-f93b8a3b-dbb9-48d5-b80a-224d17ee5fba.png)
+
+3. Se tiene el menú de coleccionista con la palabra "Coleccionista" en la parte superior y dos botones para navegar a las correspondientes listas. Clic en "CREAR ÁLBUM".
+
+![image](https://user-images.githubusercontent.com/98660561/205564564-c43a0329-e44a-440d-80d2-60b27d023aa2.png)
+
+4. Se cargan el formulario para crear álbum. Diligenciar los datos correctamente:
+
+![image](https://user-images.githubusercontent.com/98660561/205564755-28d61de8-85e1-4a37-8641-fd1c753a56b1.png)
+
+![image](https://user-images.githubusercontent.com/98660561/205564822-371d9711-e6cb-4276-98b7-bf4340710e6f.png)
+
+
+5. Se muestra mensaje de confirmación en la pantalla:
+
+![image](https://user-images.githubusercontent.com/98660561/205564945-221a3caa-d01e-4e22-8670-b78aa78f1fc9.png)
+
+
+5. Se dirige a la vista anterior, se ingresa en "ÁLBUMES" y se busca el álbum agregado.
+
+![image](https://user-images.githubusercontent.com/98660561/205565103-5542df07-1a16-49d6-b31c-64a27cb559ca.png)
+
