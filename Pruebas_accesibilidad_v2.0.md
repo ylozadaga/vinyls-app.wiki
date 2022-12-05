@@ -57,7 +57,6 @@ Se realiza un barrido general por todas las HU implementadas encontrándose los 
 
 ![image](https://user-images.githubusercontent.com/98660561/205525361-6b8cd45e-be70-49c8-b92c-8d691d407b44.png)
 
-4. 
 
 ### 3.1.2 Solución a los problemas usados:
 1. Se utiliza un color amarillo más claro #FFC107 que permite un mayor contraste del label y el fondo de la aplicación.
