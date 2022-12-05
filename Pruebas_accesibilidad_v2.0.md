@@ -43,7 +43,7 @@ El 50% del esfuerzo semanal de QA engineer estará enfocado en las pruebas funci
 
 # 3 Desarrollo de pruebas
 ## 3.1 Pruebas de accesibilidad
-###3.1.1 Pruebas con AccesibilityScanner
+### 3.1.1 Pruebas con AccesibilityScanner
 Se realiza un barrido general por todas las HU implementadas encontrándose los siguientes errores:
 1. Menu inicial: se tiene como recomendación aumentar el contraste de colores, pues se tiene uno muy bajo.
 
@@ -59,7 +59,7 @@ Se realiza un barrido general por todas las HU implementadas encontrándose los 
 
 4. 
 
-###3.1.2 Solución a los problemas usados:
+### 3.1.2 Solución a los problemas usados:
 1. Se utiliza un color amarillo más claro #FFC107 que permite un mayor contraste del label y el fondo de la aplicación.
 
 ![image](https://user-images.githubusercontent.com/98660561/205525553-943e5745-80cf-4c54-ae9b-646185ecaad2.png)
