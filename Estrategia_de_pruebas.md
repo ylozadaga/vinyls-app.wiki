@@ -70,28 +70,28 @@ Se encuentra que el fallo no está asociado a un mal funcionamiento de la aplica
 ### 3.2.1 Prueba de detalle de albumes como Coleccionista
 1. Iniciar la app.
 
-![image](https://user-images.githubusercontent.com/98660561/202960318-fd20fa31-3a5e-45e2-9d48-008f45af0cab.png)
+![image](https://user-images.githubusercontent.com/98660561/205562238-30e02b8e-eea1-4795-90b6-ba4035b5fdb9.png)
 
 2. Se debe visualizar el titulo VinilosApp y los botones correspondientes al ingreso. Clic en Coleccionista:
 
-![image](https://user-images.githubusercontent.com/98660561/202960031-66701403-c011-49b9-8160-31bd8006b0e9.png)
+![image](https://user-images.githubusercontent.com/98660561/205562383-f93b8a3b-dbb9-48d5-b80a-224d17ee5fba.png)
 
-3. Se tiene el menú de coleccionista con la palabra "Coleccionista" en la parte superior y dos botones para navegar a las correspondientes listas. Clic en "ALBUMES".
+3. Se tiene el menú de coleccionista con la palabra "Coleccionista" en la parte superior y dos botones para navegar a las correspondientes listas. Clic en "ÁLBUMES".
 
-![image](https://user-images.githubusercontent.com/98660561/202960083-19d3ad28-15dc-4584-8c90-a6c9e2578fdf.png)
+![image](https://user-images.githubusercontent.com/98660561/205562465-41bdfc1c-6c66-4817-8c2d-4edeb96c75a7.png)
 
 4. Se cargan los álbumes disponibles a través de un RecyclerView. Clic en el primero que aparece en la lista.
 
-![image](https://user-images.githubusercontent.com/98660561/202960182-5e6b3219-31bc-4b6f-9cf8-656fce16d80b.png)
+![image](https://user-images.githubusercontent.com/98660561/205562539-e42ae9e6-899d-47e3-a63b-a148c5be8088.png)
 
 5. Se carga una pantalla donde se muestra el detalle del álbum seleccionado.
 
-![image](https://user-images.githubusercontent.com/98660561/202960401-324b86aa-3cad-4504-9e7f-333d8e434a60.png)
+![image](https://user-images.githubusercontent.com/98660561/205562589-45c00a26-3eaa-45de-bf4a-d70245ae4744.png)
 
 ### 3.2.2 Prueba de detalle de artistas como Visitante
 1. Iniciar la app.
 
-![image](https://user-images.githubusercontent.com/98660561/202960318-fd20fa31-3a5e-45e2-9d48-008f45af0cab.png)
+![image](https://user-images.githubusercontent.com/98660561/205562268-448400bf-b833-459f-9fb9-87cecf88263d.png)
 
 2. Se debe visualizar el titulo VinilosApp y los botones correspondientes al ingreso. Clic en Visitante:
 
@@ -112,7 +112,7 @@ Se encuentra que el fallo no está asociado a un mal funcionamiento de la aplica
 ### 3.2.3 Prueba de lista de coleccionistas como Visitante
 1. Iniciar la app.
 
-![image](https://user-images.githubusercontent.com/98660561/202960318-fd20fa31-3a5e-45e2-9d48-008f45af0cab.png)
+![image](https://user-images.githubusercontent.com/98660561/205562290-ed094aa0-7f5b-4c13-bedd-1c3cc893ca64.png)
 
 2. Se debe visualizar el titulo VinilosApp y los botones correspondientes al ingreso. Clic en Visitante:
 
