@@ -45,32 +45,17 @@ El 50% del esfuerzo semanal de QA engineer estará enfocado en las pruebas funci
 ## 3.1 Pruebas de accesibilidad
 ### 3.1.1 Pruebas con AccesibilityScanner
 Se realiza un barrido general por todas las HU implementadas encontrándose los siguientes errores:
-1. Menu inicial: se tiene como recomendación aumentar el contraste de colores, pues se tiene uno muy bajo.
+1. Crear álbum: se tiene como recomendación aumentar el contraste de colores, pues se tiene uno relativamente bajo.
 
-![image](https://user-images.githubusercontent.com/98660561/205525134-861e1446-9aed-41b8-be0d-bc8b304de491.png)
+![image](https://user-images.githubusercontent.com/98660561/205551418-1c412e36-d761-48c9-9332-ffa31ce58335.png)
 
-2. Menu inicial y todas las demás: se encuentra como sugerencia hacer más grande el botón que realiza el retorno al home.
+2. Crear álbum: recomendación sobre componentes de requerido repetidos
 
-![image](https://user-images.githubusercontent.com/98660561/205525175-f5d72e47-b7a3-4269-8ae3-a7bba95586a6.png)
+![image](https://user-images.githubusercontent.com/98660561/205551614-5052ddbc-543c-454a-91cd-c913da65cf70.png)
 
 3. Botones de toda la aplicación: hay un contraste un poco bajo entre el fondo del botón y el fondo general de la aplicación.
 
 ![image](https://user-images.githubusercontent.com/98660561/205525361-6b8cd45e-be70-49c8-b92c-8d691d407b44.png)
 
-
-### 3.1.2 Solución a los problemas usados:
-1. Se utiliza un color amarillo más claro #FFC107 que permite un mayor contraste del label y el fondo de la aplicación.
-
-![image](https://user-images.githubusercontent.com/98660561/205525553-943e5745-80cf-4c54-ae9b-646185ecaad2.png)
-
-2. Se incrementa el tamaño del botón para retornar al home a 48dp x 48 dp.
-
-![image](https://user-images.githubusercontent.com/98660561/205525695-a7686959-a988-4f23-af2c-32d05aa86812.png)
-
-3. Se opta por colocar un color claro para el fondo de los botones #DBDCE0.
-
-![image](https://user-images.githubusercontent.com/98660561/205525786-7fec75d4-bbee-4883-9e34-098dcb65572a.png)
-
-![image](https://user-images.githubusercontent.com/98660561/205536542-e84fda41-372d-4679-9b52-797fe791e309.png)
 
 
