@@ -71,3 +71,6 @@ Se realiza un barrido general por todas las HU implementadas encontrándose los 
 
 ![image](https://user-images.githubusercontent.com/98660561/205525786-7fec75d4-bbee-4883-9e34-098dcb65572a.png)
 
+![image](https://user-images.githubusercontent.com/98660561/205536542-e84fda41-372d-4679-9b52-797fe791e309.png)
+
+
