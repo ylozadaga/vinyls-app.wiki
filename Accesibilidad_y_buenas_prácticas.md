@@ -1,0 +1,1 @@
+Documento Accesibilidad y buenas prácticas [Aqui](https://uniandes-my.sharepoint.com/:b:/g/personal/ea_torresl1_uniandes_edu_co/Ed-7lauiBStJhk956Ou-zakB1G2YQafuDPnhehQMcsZmLQ?e=nON2Et)
