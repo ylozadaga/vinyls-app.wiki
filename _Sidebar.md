@@ -24,14 +24,14 @@
 #### SPRINT 1
    * [Primera reunión](Primera-Reunion-Sprint-1) 
    * [Segunda reunión](Segunda-Reunion-Sprint-1)
-   * [Retrospectiva](Retrospectiva-Sprint-1)
+   * [Retrospectiva](Retrospectiva-Sprint-Inception)
    * [Diseño arquitectonico](Arquitectura_Sprint_1)
    * [Estrategia de pruebas](Estrategia_de_pruebas)
 -----------------
 #### SPRINT 2
    * [Primera reunión](Primera-Reunion-Sprint-2) 
    * [Segunda reunión](Segunda-Reunion-Sprint-2)
-   * [Retrospectiva](Retrospectiva-Sprint-2)
+   * [Retrospectiva](Retrospectiva-Sprint-1)
    * [Perfilamiento](Perfilamiento)
    * [Micro optimizadores](Micro-optimizadores)
    * [Diseño arquitectonico](Arquitectura_Sprint_1)
@@ -41,7 +41,7 @@
 #### SPRINT 3
    * [Primera reunión](Primera-Reunion-Sprint-3) 
    * [Segunda reunión](Segunda-Reunion-Sprint-3)
-   * [Retrospectiva](Retrospectiva-Sprint-3)
+   * [Retrospectiva](Retrospectiva-Sprint-2)
    * [Perfilamiento](Perfilamiento)
    * [Micro optimizadores](Micro-optimizadores)
    * [Diseño arquitectonico](Arquitectura_Sprint_1)
