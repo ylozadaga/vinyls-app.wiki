@@ -2,7 +2,7 @@
 
 ## 1.1 Nombre: Vinyls App
 
-## 1.2 Version: 2.0
+## 1.2 Version: 3.0
 
 ## 1.3 Descripcion: 
 
@@ -54,10 +54,17 @@ Para correcta ejecución de las pruebas automatizadas se requiere lo siguiente:
 * Sobre el paquete navigation dar clic derecho y seleccionar la opción "Run Tests ...":
 ![image](https://user-images.githubusercontent.com/98660561/202955831-fcf04744-4fcb-4b33-80c1-6a4e66f0b297.png)
 
-* Se tienen un total de 21 pruebas que comprenden las HU correspondientes a los dos primeros sprints, deben ejecutarse con éxito:
+* Se tienen un total de 23 pruebas que comprenden las HU correspondientes a los 3 sprints, se tiene fallo en 3:
 
-![image](https://user-images.githubusercontent.com/98660561/202956537-eceb480f-13c6-42fc-9f14-a20b1b2714c5.png)
+![image](https://user-images.githubusercontent.com/98660561/205559805-9c7f1d0a-6e03-414c-a628-a048b785e670.png)
 
+Se encuentra que el fallo no está asociado a un mal funcionamiento de la aplicación, sino a la mala escritura de la prueba pues se esperaba que el texto se presentara sin tildes y se presentó con tildes:
+
+![image](https://user-images.githubusercontent.com/98660561/205560161-86d0f442-4f30-4e2f-a9cd-de418abc1b54.png)
+
+![image](https://user-images.githubusercontent.com/98660561/205560345-734e3ddc-a197-41ed-935a-dd07155e4e3d.png)
+
+![image](https://user-images.githubusercontent.com/98660561/205560486-49228d9b-0084-4a1a-8c60-4ffe35ced87a.png)
 
 ## 3.2 Pruebas E2E manuales
 ### 3.2.1 Prueba de detalle de albumes como Coleccionista
