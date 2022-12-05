@@ -109,19 +109,24 @@ Se encuentra que el fallo no está asociado a un mal funcionamiento de la aplica
 
 ![image](https://user-images.githubusercontent.com/98660561/202960746-dc927395-e141-46bb-9dbe-ac5910121d6d.png)
 
-### 3.2.3 Prueba de lista de coleccionistas como Visitante
+### 3.2.3 Prueba de detalle coleccionista como Visitante
 1. Iniciar la app.
 
 ![image](https://user-images.githubusercontent.com/98660561/205562290-ed094aa0-7f5b-4c13-bedd-1c3cc893ca64.png)
 
 2. Se debe visualizar el titulo VinilosApp y los botones correspondientes al ingreso. Clic en Visitante:
 
-![image](https://user-images.githubusercontent.com/98660561/202960547-10007b3a-e3bd-4ef4-ac75-8e0c08fa67ee.png)
+![image](https://user-images.githubusercontent.com/98660561/205563646-158bec67-6f84-4d3e-83aa-cdd006d982bb.png)
 
 3. Se tiene el menú de visitante con la palabra "Visitante" en la parte superior y tres botones para navegar a las correspondientes listas. Clic en "COLECCIONISTAS".
 
-![image](https://user-images.githubusercontent.com/98660561/202960976-534a7b8c-4bca-4d09-b0e1-cfc9d4b32cc3.png)
+![image](https://user-images.githubusercontent.com/98660561/205563713-2405f934-5690-4dcf-b13f-87794d337777.png)
 
-4. Se cargan los coleccionistas disponibles a través de un RecyclerView.
+4. Se cargan los coleccionistas disponibles a través de un RecyclerView. Se selecciona el segundo en la lista:
 
-![image](https://user-images.githubusercontent.com/98660561/202961058-a0c29e4a-a167-4ffc-ac0f-cd11799799ee.png)
+![image](https://user-images.githubusercontent.com/98660561/205563780-fcb6dcd8-9f79-44ff-abb7-7f9bb2006d6c.png)
+
+5. Se observa el detalle del coleccionista seleccionado:
+
+![image](https://user-images.githubusercontent.com/98660561/205563901-48d4af27-5e33-4c33-ae0c-6e5171a88d95.png)
+
